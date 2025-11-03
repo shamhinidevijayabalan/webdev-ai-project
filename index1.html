@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Café Luna — Home</title>
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<header class="nav-wrap">
+			<nav class="navbar container">
+				<div class="logo">Café Luna</div>
+				<ul class="nav-links">
+					<li><a href="#">Home</a></li>
+					<li><a href="#menu">Menu</a></li>
+					<li><a href="#about">About</a></li>
+					<li><a href="#contact">Contact</a></li>
+				</ul>
+			</nav>
+		</header>
+
+		<main>
+			<section class="hero">
+				<div class="hero-content container">
+					<h1>Welcome to Café Luna</h1>
+					<p>Small-batch coffee, warm pastries, and good company — right around the corner.</p>
+					<a class="btn" href="#menu">View Menu</a>
+				</div>
+			</section>
+
+			<section id="menu" class="products container">
+				<h2 class="section-title">Our Favorites</h2>
+				<div class="card-grid">
+					<article class="card">
+						<div class="card-media">
+							<img src="pet.jpg" alt="Espresso" />
+						</div>
+						<div class="card-body">
+							<h3>Espresso</h3>
+							<p>Rich, concentrated, and smooth. A perfect single shot to start your day.</p>
+							<div class="price">$2.50</div>
+						</div>
+					</article>
+
+					<article class="card">
+						<div class="card-media">
+							<img src="pet.jpg" alt="Café Latte" />
+						</div>
+						<div class="card-body">
+							<h3>Café Latte</h3>
+							<p>Steamed milk and espresso with a silky foam — a classic comfort.</p>
+							<div class="price">$3.75</div>
+						</div>
+					</article>
+
+					<article class="card">
+						<div class="card-media">
+							<img src="pet.jpg" alt="Almond Croissant" />
+						</div>
+						<div class="card-body">
+							<h3>Almond Croissant</h3>
+							<p>Buttery, flaky, and filled with almond cream — baked fresh daily.</p>
+							<div class="price">$2.95</div>
+						</div>
+					</article>
+				</div>
+			</section>
+		</main>
+
+		<footer class="site-footer">
+			<div class="container">
+				<p>&copy; <span id="year"></span> Café Luna • 123 Coffee Lane</p>
+			</div>
+		</footer>
+
+		<script>
+			// small script for footer year
+			document.getElementById('year').textContent = new Date().getFullYear();
+		</script>
+	</body>
+</html>
